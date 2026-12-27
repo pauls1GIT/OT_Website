@@ -1,0 +1,15 @@
+{
+  "update_mask": "resources",
+  "app": {
+    "resources": [
+      {
+        "name": "secret",
+        "secret": {
+          "scope": "orbitaltemplars",
+          "key": "gmail-app-password",
+          "permission": "READ"
+        }
+      }
+    ]
+  }
+}

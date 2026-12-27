@@ -1,0 +1,8 @@
+command:
+  - node
+  - server.js
+env:
+  - name: GMAIL_APP_PASSWORD
+    valueFrom: secret
+health_check:
+  path: /health
